@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YT Studio Title Bridge",
+  "version": "1.0",
+  "description": "Reads YouTube Studio subscriber tableData and writes it into the tab title.",
+  "content_scripts": [
+    {
+      "matches": ["https://studio.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["page.js"],
+      "matches": ["https://studio.youtube.com/*"]
+    }
+  ]
+}
